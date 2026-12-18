@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/Minergold121/meeting-excuse-20261218-w1/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 [![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/Minergold121/meeting-excuse-20261218-w1/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
-A one-sentence excuse for missing a meeting: showed up yesterday, waited ten minutes, and left proudly convinced everyone else had forgotten. The program writes the line to `/output/entry.txt` and prints it.
+Yesterday's meeting, attended with total confidence and nobody else present: this tiny program saves that excuse for judging and echoes it to the terminal.
 
 ## Run it
 
